@@ -1,5 +1,14 @@
 # Project Progress - SAM_Windows (2026-Q4)
 
+## Q4 release merged into master (SAM_Windows#16) - 2026-12-29
+
+- **PR/status:** [SAM_Windows#16](https://github.com/SAM-BIM/SAM_Windows/pull/16) merged into `master` at `f150bb696611d783acc0716fb62d7b1b891f1452` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`fd712e8e574935b3c65831a09c9c8b97540e3b95`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Build (Windows) success](https://github.com/SAM-BIM/SAM_Windows/actions/runs/52542137816).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Q4 agent instructions rollout closeout - 2026-10-12
 
 - SAM-BIM/SAM_Windows#14 merged as `958c23d312bf5d048cc037da4d211310d478ee40` (merge commit pinned to approved head `3dc64ed31e6d0104b51be7d74065513e33671d4a`; base `sow/2026-Q4` `4f7dc060cff026f87b5141c9de154d0ce217a23b`; validated content `89730dbdc294387f1d21d1562841edba163d3636`). Owner-authorized 2026-10-12 after an independent review (`AGENT_ROLLOUT_REVIEW_2026-10-12.md`, local to the owner's workspace, not committed).
